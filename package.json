@@ -1,0 +1,37 @@
+{
+  "name": "random-quote-generator-api",
+  "version": "1.0.0",
+  "description": "A simple Node.js API for fetching random quotes for apps, CLIs, and web projects.",
+  "keywords": [
+    "\"keywords\":",
+    "[",
+    "\"quotes\"",
+    "\"random-quotes\"",
+    "\"quote-generator\"",
+    "\"nodejs\"",
+    "\"javascript\"",
+    "\"api\"",
+    "\"inspirational-quotes\"",
+    "\"motivation\"",
+    "\"cli\"",
+    "\"utility\"]"
+  ],
+  "homepage": "https://github.com/CrufusInTech/Random-Quote-Generator-Api#readme",
+  "bugs": {
+    "url": "https://github.com/CrufusInTech/Random-Quote-Generator-Api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CrufusInTech/Random-Quote-Generator-Api.git"
+  },
+  "license": "MIT",
+  "author": "CrufusInTech",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
